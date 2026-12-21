@@ -1,0 +1,53 @@
+[
+  {
+    "id": "maribank",
+    "bank": "MariBank",
+    "mark": "M",
+    "name": "JAREN TABUTABO",
+    "network": "InstaPay",
+    "account": "MariBank ****5958",
+    "version": "20261221",
+    "theme": {
+      "accent": "#d45814",
+      "from": "#f08234",
+      "to": "#b9461a",
+      "inkDark": "#f28538",
+      "inkLight": "#c94d14",
+      "glow": "rgba(238, 122, 44, 0.24)"
+    }
+  },
+  {
+    "id": "gcash",
+    "bank": "GCash",
+    "mark": "G",
+    "name": "JA**N T.",
+    "network": "InstaPay",
+    "account": "GCash +63 939 341 ••••",
+    "version": "20261221",
+    "theme": {
+      "accent": "#1e60e6",
+      "from": "#3a7ff7",
+      "to": "#1a43ba",
+      "inkDark": "#4d8cff",
+      "inkLight": "#1d56d8",
+      "glow": "rgba(41, 121, 255, 0.24)"
+    }
+  },
+  {
+    "id": "maya",
+    "bank": "Maya",
+    "mark": "m",
+    "name": "JAREN TABUTABO",
+    "network": "InstaPay",
+    "account": "Maya @hoyjaren · ****1261",
+    "version": "20261221",
+    "theme": {
+      "accent": "#008a3e",
+      "from": "#12c461",
+      "to": "#007a37",
+      "inkDark": "#1fd66c",
+      "inkLight": "#007d38",
+      "glow": "rgba(0, 177, 79, 0.22)"
+    }
+  }
+]
